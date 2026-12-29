@@ -11,3 +11,12 @@ tracks/config.status
 tracks/config.h
 tracks/stamp-h1
 Makefile
+*.obj
+*.exe
+*.dll
+*.ilk
+*.pdb
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+build/

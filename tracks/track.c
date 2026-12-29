@@ -15,6 +15,10 @@
 #include <string.h>
 #include <strings.h>
 
+#ifndef M_PI
+#define M_PI 3.14159265358979323846
+#endif
+
 #include <cairo.h>
 
 #include "hurdat.h"
@@ -1251,7 +1255,7 @@ static void write_stormdata(struct stormdata *storms, struct args *args)
     }
   }
 
-  file = fopen(args->output, "w+");
+  file = fopen(args->output, "wb+");
   cairo_surface_write_to_png_stream(surface, write_callback, file);
 
   cairo_destroy(cr);
